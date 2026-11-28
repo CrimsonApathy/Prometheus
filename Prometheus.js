@@ -11,12 +11,12 @@ const SETTINGS = {
      onSelect: (item) => { ...your code } -> runs your own code when chosen
    With neither, a popup just shows the button name. */
 const MENU_ITEMS = [
-  { label: "Crimson",  desc: "Check what you're carrying and use it on the spot." },
-  { label: "Aqua", desc: "Review your abilities and pick the ones to bring along." },
-  { label: "Aprl",  desc: "Change your gear to get ready for the next fight." },
-  { label: "Apathy", desc: "See your level, stats, and progress at a glance." },
-  { label: "Gab", desc: "Spend time with friends to grow stronger bonds." },
-  { label: "Scarlet", desc: "Adjust the game's settings to how you like to play." }
+  { label: "Gab",  desc: "GABRIEL" },
+  { label: "Crimson", desc: "The Trickster" },
+  { label: "Aprl",  desc: "Eepyhed" },
+  { label: "Scarlet", desc: "The Magician" },
+  { label: "Apathy", desc: "The Fool" },
+  { label: "Aqua", desc: "The HangedMan" }
   // Example with a link:
   // { label: "GitHub", desc: "Visit my profile.", link: "https://github.com" },
   // Example with your own code:
