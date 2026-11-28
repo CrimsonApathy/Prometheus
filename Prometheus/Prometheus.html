@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="Prometheus.css">
+</head>
+<body>
+<div class="stage">
+  <div class="shard s1"></div><div class="shard s2"></div><div class="shard s3"></div>
+  <div class="ghost" id="ghost"></div>
+
+  <main class="layout">
+    <section class="left">
+      <div class="head">
+        <h1 class="title" id="title"></h1>
+        <div class="date" id="date"></div>
+      </div>
+      <ul class="menu" id="menu"></ul>
+    </section>
+
+    <aside class="info" id="info">
+      <div class="info-title" id="infoTitle"></div>
+      <p class="info-desc" id="infoDesc"></p>
+    </aside>
+  </main>
+
+  <div class="hints" id="hints"><span>&uarr;&darr;</span> Select &nbsp; <span>Enter</span> Confirm</div>
+</div>
+
+<div class="toast" id="toast"></div>
+<div class="wipe" id="wipe"><i></i><i></i></div>
+
+<script src="Prometheus.js"></script>
+</body>
+</html>
