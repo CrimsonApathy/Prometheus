@@ -1,6 +1,6 @@
 /* ===== EDIT YOUR MENU HERE ===== */
 const SETTINGS = {
-  title: "Menu",      // big heading at the top
+  title: "Unorthodox Files",      // big heading at the top
   showDate: true,     // today's date next to the title
   showHints: true     // keyboard hint bar at the bottom
 };
@@ -11,12 +11,12 @@ const SETTINGS = {
      onSelect: (item) => { ...your code } -> runs your own code when chosen
    With neither, a popup just shows the button name. */
 const MENU_ITEMS = [
-  { label: "Items",  desc: "Check what you're carrying and use it on the spot." },
-  { label: "Skills", desc: "Review your abilities and pick the ones to bring along." },
-  { label: "Equip",  desc: "Change your gear to get ready for the next fight." },
-  { label: "Status", desc: "See your level, stats, and progress at a glance." },
-  { label: "Social", desc: "Spend time with friends to grow stronger bonds." },
-  { label: "Config", desc: "Adjust the game's settings to how you like to play." }
+  { label: "Crimson",  desc: "Check what you're carrying and use it on the spot." },
+  { label: "Aqua", desc: "Review your abilities and pick the ones to bring along." },
+  { label: "Aprl",  desc: "Change your gear to get ready for the next fight." },
+  { label: "Apathy", desc: "See your level, stats, and progress at a glance." },
+  { label: "Gab", desc: "Spend time with friends to grow stronger bonds." },
+  { label: "Scarlet", desc: "Adjust the game's settings to how you like to play." }
   // Example with a link:
   // { label: "GitHub", desc: "Visit my profile.", link: "https://github.com" },
   // Example with your own code:
