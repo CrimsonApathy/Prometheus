@@ -11,12 +11,12 @@ const SETTINGS = {
      onSelect: (item) => { ...your code } -> runs your own code when chosen
    With neither, a popup just shows the button name. */
 const MENU_ITEMS = [
-  { label: "Gab",  desc: "GABRIEL" },
-  { label: "Crimson", desc: "The Trickster" },
-  { label: "Aprl",  desc: "Eepyhed" },
-  { label: "Scarlet", desc: "The Magician" },
-  { label: "Apathy", desc: "The Fool" },
-  { label: "Aqua", desc: "The HangedMan" }
+  { label: "1",  desc: "1" },
+  { label: "2", desc: "2" },
+  { label: "3",  desc: "3" },
+  { label: "4", desc: "4" },
+  { label: "5", desc: "5" },
+  { label: "6", desc: "6" }
   // Example with a link:
   // { label: "GitHub", desc: "Visit my profile.", link: "https://github.com" },
   // Example with your own code:
